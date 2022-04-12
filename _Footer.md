@@ -1,0 +1,1 @@
+Обсудить на [форуме](https://github.com/Chimildic/gooex/discussions/1)
